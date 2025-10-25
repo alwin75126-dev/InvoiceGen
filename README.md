@@ -1,0 +1,1 @@
+A Python-based graphical application that helps users easily create professional invoices in PDF format. It allows entering client details and adding multiple items with quantity and price through an interactive Tkinter interface.
